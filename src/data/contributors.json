@@ -40,6 +40,25 @@
       "github": "alperenag",
       "signupAt": "2026-09-14T16:18:12.262Z",
       "avatar": "/img/contributors/823792915809173545.webp"
+    },
+    {
+      "id": "227254146292514816",
+      "name": "thomasg",
+      "country": "United States",
+      "city": "Alpine",
+      "lat": 30.3586,
+      "lng": -103.6621,
+      "tz": "America/Chicago",
+      "disciplines": [
+        "Assembly",
+        "Flight Test",
+        "Regulatory"
+      ],
+      "blurb": "I'm the founder of Arrow, and I'm building Arrow's designs in west Texas",
+      "joined": "2021-06",
+      "discord": "thomasg",
+      "signupAt": "2026-12-07T16:11:33.778Z",
+      "avatar": "/img/contributors/227254146292514816.webp"
     }
   ]
 }
