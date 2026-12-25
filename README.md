@@ -8,6 +8,17 @@ If you want to propose changes on the website, you can fork the repository and m
 
 Any of the Arrow `webdevelopers` will be able to review your changes and merge the PR once approved. Upon merge, the `staging` branch will automatically trigger a deployment to the arrow [staging environment](https://stg.arrowair.com). Once staging looks good, a PR will be created to the `main` branch, automatically deploying to [production](https://www.arrowair.com).
 
+### Publishing project docs
+
+The website pulls the public docs listed in `external-docs.json` during each build.
+The daily **Deploy Staging** run compares the Git trees it imported with the
+last production upload. If the docs changed, it requests **Deploy Production**
+on `main`. It never promotes the staging branch or needs a token from a project.
+
+Run **Deploy Staging** manually on `staging` to check for changes without
+publishing to production. For an immediate release or to restore a missing
+`/external-docs-revision.txt`, run **Deploy Production** on `main`.
+
 ### Installation
 
 ```
