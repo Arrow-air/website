@@ -19,3 +19,7 @@ As we evolve the concept, details will change from the original specification, b
 :::tip Get Involved
 If you're interested in joining Arrow as a manufacturer, or in helping build our manufacturing protocol, please introduce yourself on our [Discord](https://discord.gg/arrow) or [governance forum](https://dao.arrowair.com/) and we'd be happy to discuss more.
 :::
+
+## 制造
+
+这是 Arrow 的制造页面。
