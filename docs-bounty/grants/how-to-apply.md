@@ -47,3 +47,7 @@ Once approved, you'll be onboarded to the project. Payments are released against
 - Be specific about deliverables, since vague proposals are harder to approve
 - Show prior work or relevant experience where possible
 - Start smaller if you're new to the community; build trust with bounties first
+
+## 简体中文
+
+请参阅英文版本。

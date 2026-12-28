@@ -14,3 +14,7 @@ If you have something larger in mind than a bounty, [How to Apply](./how-to-appl
 ## What gets recorded here
 
 Each entry names the project, the recipient, the amount awarded, and the month the work completed. Amounts shown are the final approved figure, so they account for any scope changes agreed along the way rather than the amount originally requested.
+
+## 简体中文
+
+请参阅英文版本。

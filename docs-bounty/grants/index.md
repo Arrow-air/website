@@ -28,3 +28,7 @@ Grants are open to anyone, including community members, independent contributors
 | Large | $5,000+ | 20,000+ | Multi-month, reviewed by DAO |
 
 Large grants require a DAO governance vote before approval.
+
+## 简体中文
+
+请参阅英文版本。
