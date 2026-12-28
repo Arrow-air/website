@@ -90,3 +90,7 @@ Violations can be reported in the DAO Forum or directly to a core contributor. S
 ---
 
 *This Code of Conduct applies across all Arrow community spaces. It complements the [Arrow Constitution](/docs/governance/constitution), which governs formal DAO operations.*
+
+## 简体中文
+
+这里是简体中文版本的内容。

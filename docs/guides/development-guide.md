@@ -168,3 +168,7 @@ Repositories are managed through Terraform. For repo changes, contact @owlot.
 ## Admin Access
 
 Elevated platform access is limited. Ping @thomasg or @owlot with what you need.
+
+## 简体中文
+
+这里是简体中文版本的内容。

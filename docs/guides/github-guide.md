@@ -51,3 +51,7 @@ Review comments are about the work, never the person. Questions in a review are 
 ## You don't have to be a developer
 
 Plenty of valuable GitHub contributions involve no local setup at all. Every docs page has an **Edit this page** link that opens the file on GitHub, where you can fix a typo or clarify a paragraph entirely in the browser and GitHub will fork, branch, and open the PR for you. Writing an issue that clearly describes a problem is a contribution too, and often a more valuable one than the fix.
+
+## 简体中文
+
+这里是简体中文版本的内容。
