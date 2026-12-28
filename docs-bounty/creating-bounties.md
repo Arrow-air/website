@@ -115,3 +115,7 @@ the canonical taxonomy (`src/data/disciplines.json`), so don't edit
 `bounty.yml`'s option lists by hand. Taxonomy changes go through community
 review; after one lands, regenerate the form with
 `node scripts/gen-bounty-form.mjs`.
+
+## 简体中文翻译
+
+请在此处添加 Simplified Chinese 翻译内容。
