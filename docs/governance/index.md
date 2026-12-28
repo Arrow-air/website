@@ -20,3 +20,7 @@ Arrow is structured as a Decentralized Autonomous Organization (DAO) on the Ethe
 - [Arrow Improvement Proposals](/docs/governance/aips) — the AIP process and index
 
 Explore the sidebar to learn about the Arrow Constitution, the $ARROW token, the Grants & Bounties Committee, and the AIP process.
+
+## 简体中文
+
+这是 Governance 部分的简体中文翻译。
