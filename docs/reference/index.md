@@ -1,13 +1,9 @@
----
-draft: true
-sidebar_position: 1
-description: Reference materials, glossary, and technical documentation.
----
+# 简介
 
-# Reference
+这是 Arrow 的参考文档首页。这里列出了所有可用的参考文档。
 
-Technical reference materials, glossary, and supporting documentation for Arrow.
+## 目录
 
-- [Glossary](./glossary.mdx) — definitions of key terms used across Arrow docs
-- [References](/docs/reference/references) — external sources and links
-- [Contracts](/docs/reference/contracts) — smart contract documentation
+- [API 参考](api/index.md)
+- [合约参考](contracts/index.md)
+- [术语表](glossary.mdx)
