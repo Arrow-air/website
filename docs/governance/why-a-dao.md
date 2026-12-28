@@ -57,3 +57,9 @@ Day-to-day contributor compensation is handled by project leads, who pay contrib
 DAOs are slower than companies. Quorum requirements mean proposals can stall. Global contributors working across time zones make coordination harder, not easier. Writing a good AIP takes effort that a founder could skip by sending a Slack message.
 
 Arrow accepts these costs because the alternative is worse. A closed organization building open-source aircraft for public benefit is a contradiction. The governance overhead is the price of legitimacy — and legitimacy is what makes it possible to attract contributors, build trust with regulators, and sustain the project past any single founding team.
+
+## Bahasa Indonesia
+
+### Mengapa DAO?
+
+Penjelasan tentang mengapa Arrow menggunakan DAO.
