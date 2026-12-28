@@ -46,3 +46,18 @@ Reward sizes reflect the scope and complexity of the work, so larger and more te
 Browse the [bounty board](/bounty) to see what is currently open, and filter by discipline to find work that matches your background. When something looks interesting, open the linked GitHub issue. That issue holds the full scope, deliverables and acceptance criteria, and it is the authoritative version of the bounty rather than the card on the board.
 
 Ready to claim? See [How to Claim](./how-to-claim) for the step-by-step process.
+
+## 한국어 (ko-KR)
+
+悬赏란 무엇인가요?
+
+悬赏是开源项目中的一种激励机制，旨在鼓励开发者为项目贡献代码、文档或其他有价值的贡献。通过悬赏，项目维护者可以为特定的问题或任务提供奖励，以吸引开发者参与并解决这些问题。
+
+悬赏通常包括以下内容：
+
+- **悬赏金额**：悬赏的金额通常以加密货币或美元等货币表示。
+- **悬赏任务**：悬赏任务描述了需要完成的具体工作或问题。
+- **悬赏期限**：悬赏任务的完成期限，超过期限未完成的任务可能会被取消或重新分配。
+- **悬赏状态**：悬赏任务的当前状态，如“开放”、“进行中”或“已完成”。
+
+悬赏的目的是为了促进开源项目的持续发展和改进，通过提供经济激励，吸引更多开发者参与其中。
