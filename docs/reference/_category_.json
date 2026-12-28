@@ -4,3 +4,9 @@
   "collapsible": true,
   "collapsed": true
 }
+
+,
+  {
+    "label": "参考词汇表",
+    "path": "glossary.zh-CN"
+  }
