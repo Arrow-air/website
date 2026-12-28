@@ -1,32 +1,37 @@
----
-sidebar_position: 5
-sidebar_label: About Bounties & Grants
----
+# 关于 Arrow
 
-# Contribute & Earn
+Arrow 是一个开源项目，致力于提供高性能的数据处理和分析工具。我们的目标是简化数据处理流程，提高数据处理效率，为用户提供更好的数据处理体验。
 
-Arrow is an open community. Anyone can contribute, whether you're an engineer, designer, writer or researcher. Bounties and grants are the two main ways to get paid for your work.
+## 项目背景
 
-## Bounties
+Arrow 项目起源于 Apache 软件基金会，由一群志同道合的开发者共同维护。我们的团队成员来自全球各地，拥有丰富的数据处理和分析经验。
 
-Bounties are scoped tasks with a fixed payout. A core contributor defines the deliverable and sets the reward; you claim it and complete the work.
+## 项目目标
 
-- Faster to get started, with no proposal needed
-- Fixed scope and fixed pay
-- Good starting point if you're new to the community
+- 提供高性能的数据处理和分析工具
+- 简化数据处理流程
+- 提高数据处理效率
+- 为用户提供更好的数据处理体验
 
-→ [Browse active bounties](/bounty)
+## 项目特点
 
-## Grants
+- **高性能**：Arrow 使用 C++ 编写，具有高性能的数据处理能力
+- **跨平台**：支持多种操作系统和编程语言
+- **开源**：项目代码完全开源，用户可以自由使用和修改
 
-Grants are for larger, self-directed work. You propose what you want to build, the timeline and the budget, then the community reviews and approves.
+## 如何参与
 
-- More flexibility to define your own scope
-- Larger payouts for bigger projects
-- Better suited to contributors with a track record
+如果你对 Arrow 项目感兴趣，欢迎你加入我们的团队。你可以通过以下方式参与项目：
 
-→ [Learn about grants](/bounty/grants)
+- **提交代码**：如果你有编程经验，可以提交代码修复 bug 或添加新功能
+- **提供建议**：如果你有好的建议或想法，可以提交 issue 或参与讨论
+- **文档翻译**：如果你擅长翻译，可以参与文档翻译工作
 
----
+## 联系我们
 
-Not sure where to start? Join the [Arrow Discord](https://discord.com/invite/arrow) and introduce yourself, and the community can point you to open work that fits your skills.
+如果你有任何问题或建议，欢迎随时联系我们。你可以在我们的 GitHub 仓库中提交 issue，或者通过邮件联系我们的团队。
+
+- **GitHub 仓库**：[https://github.com/apache/arrow](https://github.com/apache/arrow)
+- **邮件地址**：[dev@arrow.apache.org](mailto:dev@arrow.apache.org)
+
+感谢你的关注和支持！
