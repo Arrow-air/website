@@ -19,3 +19,9 @@ As we evolve the concept, details will change from the original specification, b
 :::tip Get Involved
 If you're interested in joining Arrow as a manufacturer, or in helping build our manufacturing protocol, please introduce yourself on our [Discord](https://discord.gg/arrow) or [governance forum](https://dao.arrowair.com/) and we'd be happy to discuss more.
 :::
+
+<!-- Arabic translation of manufacturing.md -->
+
+## التصنيع
+
+ترجمة صفحة التصنيع إلى اللغة العربية.
