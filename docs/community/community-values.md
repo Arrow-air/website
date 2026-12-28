@@ -71,3 +71,7 @@ If you want to earn trust at Arrow, the path is the same for everyone:
 Being rigorous isn't the same as moving slowly. We're honest about failure, thorough in our documentation, and public about our mistakes. When a test fails, we document why. When a design assumption turns out to be wrong, we say so and fix it. Arrow's long-term credibility depends on being the kind of organization that actually gets this right, not just one that moves fast.
 
 Patience matters here. The path from a 25kg quadcopter to something that carries people is long. We'd rather build a solid foundation than rush toward a milestone we're not ready for.
+
+## 简体中文翻译
+
+这里是社区价值观的简体中文翻译。

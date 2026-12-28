@@ -40,3 +40,7 @@ Stepping away is normal. When you pause, leave a short note on the issue or PR: 
 ## When real-time is worth it
 
 Some things are cheaper live: design reviews, untangling a misunderstanding, meeting the people behind the handles. That's what the [community calls](/docs/community/community-calls) are for. Talk it through on the call, then write the outcome down.
+
+## 简体中文翻译
+
+这里是异步工作的简体中文翻译。
