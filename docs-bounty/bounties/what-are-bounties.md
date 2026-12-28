@@ -46,3 +46,9 @@ Reward sizes reflect the scope and complexity of the work, so larger and more te
 Browse the [bounty board](/bounty) to see what is currently open, and filter by discipline to find work that matches your background. When something looks interesting, open the linked GitHub issue. That issue holds the full scope, deliverables and acceptance criteria, and it is the authoritative version of the bounty rather than the card on the board.
 
 Ready to claim? See [How to Claim](./how-to-claim) for the step-by-step process.
+
+## German (de) Version
+
+Hier ist die deutsche Übersetzung des Guides 'What are Bounties'.
+
+[Übersetzung des Inhalts hier einfügen]
