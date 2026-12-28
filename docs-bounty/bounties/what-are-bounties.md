@@ -46,3 +46,31 @@ Reward sizes reflect the scope and complexity of the work, so larger and more te
 Browse the [bounty board](/bounty) to see what is currently open, and filter by discipline to find work that matches your background. When something looks interesting, open the linked GitHub issue. That issue holds the full scope, deliverables and acceptance criteria, and it is the authoritative version of the bounty rather than the card on the board.
 
 Ready to claim? See [How to Claim](./how-to-claim) for the step-by-step process.
+
+## Brazilian Portuguese (pt-BR)
+
+- **What are Bounties?**
+  - Arrow bounties are rewards for contributions to the project. They are a way to recognize and incentivize community members who contribute to the development of Arrow.
+
+- **Content/Documentation Category**
+  - This category includes tasks related to improving the documentation and content of the Arrow project. Contributions can range from fixing typos to writing new articles or guides.
+
+- **How to Find OPEN Bounties**
+  - You can find open bounties on the Arrow bounty board. Simply visit the [bounty page](/docs-bounty/bounties/what-are-bounties) and look for tasks marked as 'OPEN'.
+
+- **How to Comment to Claim**
+  - To claim a bounty, leave a comment on the relevant issue or task. Make sure to clearly state your intention to work on the task and any questions you might have.
+
+- **Assignment by a Core Contributor**
+  - Once you comment, a core contributor will review your request. If they approve, you will be assigned to the task.
+
+- **CLA Signing**
+  - Before starting work, you need to sign the Contributor License Agreement (CLA). This agreement ensures that you retain ownership of your contributions while allowing Arrow to use them.
+
+- **PR Submission**
+  - After completing the task, submit a pull request (PR) with your changes. Make sure to follow the [GitHub guide](/docs/guides/github-guide) for best practices.
+
+- **Payment after Approval**
+  - Once your PR is approved, you will be paid the bounty amount (50 USDC) within 5 business days. Payments are made via the USDC network.
+
+**Note:** Terms like bounty labels and Discord channel names are kept in English. For more information, refer to the [English source pages](/docs-bounty/bounties/what-are-bounties).
