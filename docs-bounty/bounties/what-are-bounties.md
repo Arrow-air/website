@@ -46,3 +46,16 @@ Reward sizes reflect the scope and complexity of the work, so larger and more te
 Browse the [bounty board](/bounty) to see what is currently open, and filter by discipline to find work that matches your background. When something looks interesting, open the linked GitHub issue. That issue holds the full scope, deliverables and acceptance criteria, and it is the authoritative version of the bounty rather than the card on the board.
 
 Ready to claim? See [How to Claim](./how-to-claim) for the step-by-step process.
+
+## French Translation
+
+### Qu'est-ce qu'un Bounty ?
+
+Un Bounty est un moyen de récompenser les contributions à un projet open source. Les contributeurs peuvent proposer des solutions à des problèmes spécifiques et recevoir une récompense financière pour leur travail.
+
+### Comment réclamer un Bounty ?
+
+1. **Trouvez un Bounty** : Consulitez la liste des Bounties disponibles sur le site web de Arrow.
+2. **Proposez une solution** : Créez une Pull Request avec votre solution et expliquez comment elle résout le problème.
+3. **Attendez la révision** : Les membres du projet examineront votre proposition et vous informeront de leur décision.
+4. **Recevez la récompense** : Si votre proposition est acceptée, vous recevrez la récompense en USDC.
