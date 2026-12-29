@@ -6,6 +6,11 @@ on:
       - main
   workflow_dispatch:
 
+# A docs refresh must not upload over a release already in progress.
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
 jobs:
   build-and-deploy:
     uses: ./.github/workflows/build-and-deploy.yml
