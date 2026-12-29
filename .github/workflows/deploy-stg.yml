@@ -29,3 +29,49 @@ jobs:
     permissions:
       id-token: write
       contents: read
+
+  # The daily schedule runs on staging, the default branch. Compare only
+  # the imported docs; never copy the staging site to production.
+  compare-docs:
+    needs: [build-and-deploy, invalidate-cloudfront]
+    if: >-
+      github.repository == 'Arrow-air/website' && github.ref == 'refs/heads/staging' &&
+      (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions: {}
+    outputs:
+      changed: ${{ steps.compare.outputs.changed }}
+    steps:
+      - name: Compare the imported docs with production
+        id: compare
+        shell: bash
+        env:
+          CANDIDATE: ${{ needs.build-and-deploy.outputs.docs_revision }}
+        run: |
+          live=$(curl -fsS --max-time 15 --retry 2 https://arrowair.com/external-docs-revision.txt)
+          if [[ ! $live =~ ^[0-9a-f]{64}$ || ! $CANDIDATE =~ ^[0-9a-f]{64}$ ]]; then
+            echo "::error::Invalid project docs revision; not requesting a release"
+            exit 1
+          fi
+          changed=false
+          if [[ $live != "$CANDIDATE" ]]; then changed=true; fi
+          echo "Project docs changed: $changed"
+          echo "changed=$changed" >> "$GITHUB_OUTPUT"
+
+  # Manual staging runs are a dry run. Only this job can dispatch a build;
+  # it checks out no code and uses the website's own short-lived token.
+  refresh-docs:
+    needs: compare-docs
+    if: github.event_name == 'schedule' && needs.compare-docs.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    permissions:
+      actions: write
+    steps:
+      - name: Rebuild production from main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --method POST "repos/$GITHUB_REPOSITORY/actions/workflows/deploy-prd.yml/dispatches" \
+            -f ref=main

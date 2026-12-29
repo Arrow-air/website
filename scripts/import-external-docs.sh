@@ -153,6 +153,13 @@ copy_source_docs() {
 
 		cd "$tmp_dir"
 		git sparse-checkout set "$docs_path"
+		# Record the tree we actually imported, not the branch tip. Changes
+		# outside the docs directory should not trigger a website release.
+		if [ -n "${EXTERNAL_DOCS_MANIFEST:-}" ]; then
+			local tree
+			tree="$(git rev-parse --verify "HEAD:$docs_path")"
+			printf '%s %s\n' "$key" "$tree" >> "$EXTERNAL_DOCS_MANIFEST"
+		fi
 		cd "$PROJECT_ROOT"
 		source_dir="$tmp_dir/$docs_path"
 	fi

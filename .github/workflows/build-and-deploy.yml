@@ -11,6 +11,10 @@ on:
         required: true
         type: string
         description: "Environment to deploy to"
+    outputs:
+      docs_revision:
+        description: "Fingerprint of the imported project docs"
+        value: ${{ jobs.build-and-deploy-docs.outputs.docs_revision }}
 
 jobs:
   build-and-deploy-docs:
@@ -45,13 +49,29 @@ jobs:
         run: |
           npx openapi-merge-cli --config develop.openapi-merge.json
       - name: Build
-        run: npm run build
+        id: build
+        shell: bash
+        run: |
+          : > "$EXTERNAL_DOCS_MANIFEST"
+          npm run build
+          test -s "$EXTERNAL_DOCS_MANIFEST"
+          test "$(wc -l < "$EXTERNAL_DOCS_MANIFEST")" -eq "$(jq length external-docs.json)"
+          revision=$(sha256sum "$EXTERNAL_DOCS_MANIFEST" | cut -d ' ' -f 1)
+          echo "docs_revision=$revision" >> "$GITHUB_OUTPUT"
         env:
           DEPLOY_ENV: ${{ inputs.environment }}
+          EXTERNAL_DOCS_MANIFEST: ${{ runner.temp }}/external-docs.txt
       - name: Deploy to ${{ inputs.environment }} S3
         id: sync_s3
         run: |
           aws s3 sync "./build/assets/images/" "s3://${{ secrets.AWS_S3_BUCKET }}/assets/images/" --delete --size-only
           aws s3 sync "./build/" "s3://${{ secrets.AWS_S3_BUCKET }}/" --exclude "./build/assets/images"
+      - name: Record the project docs revision after the upload
+        if: inputs.environment == 'production'
+        env:
+          REVISION: ${{ steps.build.outputs.docs_revision }}
+        run: |
+          echo "$REVISION" | aws s3 cp - "s3://${{ secrets.AWS_S3_BUCKET }}/external-docs-revision.txt" \
+            --content-type text/plain --cache-control no-cache
     outputs:
-      files_changed: "${{ steps.build-and-deploy.outputs.files_changed }}"
+      docs_revision: ${{ steps.build.outputs.docs_revision }}
