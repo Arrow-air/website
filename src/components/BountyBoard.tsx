@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import disciplines from '@site/src/data/disciplines.json';
 import bounties from '@site/src/data/bounties.generated.json';
 import BountyTable, { BountyRow } from '@site/src/components/BountyTable';
@@ -41,6 +41,15 @@ export default function BountyBoard() {
   const [status, setStatus] = useState<StatusFilter>('ALL');
   const [reward, setReward] = useState<RewardFilter>('ALL');
   const [query, setQuery] = useState('');
+
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    if (params.has('category')) setCategory(params.get('category')!);
+    if (params.has('discipline')) setDiscipline(params.get('discipline')!);
+    if (params.has('status')) setStatus(params.get('status') as StatusFilter);
+    if (params.has('reward')) setReward(params.get('reward') as RewardFilter);
+    if (params.has('q')) setQuery(params.get('q')!);
+  }, []);
 
   const rowFilter = (row: BountyRow): boolean => {
     if (status !== 'ALL' && row.status !== status) return false;
@@ -140,7 +149,12 @@ export default function BountyBoard() {
         </div>
         {anyFilterActive && (
           <button
-            onClick={() => { setCategory('ALL'); setDiscipline('ALL'); setStatus('ALL'); setReward('ALL'); setQuery(''); }}
+            onClick={() => { 
+              setCategory('ALL'); setDiscipline('ALL'); setStatus('ALL'); setReward('ALL'); setQuery('');
+              const url = new URL(window.location.href);
+              ['category', 'discipline', 'status', 'reward', 'q'].forEach(p => url.searchParams.delete(p));
+              window.history.replaceState({}, '', url);
+            }}
             style={{
               ...CONTROL_STYLE,
               cursor: 'pointer',
@@ -151,6 +165,24 @@ export default function BountyBoard() {
             Clear ({totalShown}/{totalAll})
           </button>
         )}
+        <button
+          onClick={() => {
+            const url = new URL(window.location.href);
+            if (category !== 'ALL') url.searchParams.set('category', category);
+            if (discipline !== 'ALL') url.searchParams.set('discipline', discipline);
+            if (status !== 'ALL') url.searchParams.set('status', status);
+            if (reward !== 'ALL') url.searchParams.set('reward', reward);
+            if (query.trim()) url.searchParams.set('q', query.trim());
+            navigator.clipboard.writeText(url.toString());
+          }}
+          style={{
+            ...CONTROL_STYLE,
+            cursor: 'pointer',
+            background: 'var(--ifm-color-emphasis-200)',
+          }}
+        >
+          Copy filtered link
+        </button>
       </div>
 
       {totalAll === 0 && (
