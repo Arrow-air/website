@@ -58,4 +58,35 @@ import { Steps, Step } from '@site/src/components/Steps';
 - If a bounty is CLAIMED by someone else, watch the issue anyway, because claims sometimes lapse
 - Bounties marked CLOSED are no longer available; see [Previous Bounties](./previous-bounties) for the archive
 - Not a developer? Plenty of bounties are Content, Growth or Local work rather than code, so filter by discipline to find them
-- If you have an idea for a bounty, post it in Discord, or open one with the [bounty form](https://github.com/Arrow-air/website/issues/new?template=bounty.yml). Anyone can propose one, and a core contributor reviews it before it reaches the board
+- If you have an idea for a bounty, post it in Discord, or open one with the [bounty form](https://github.com/Arrow-air/website/issues/new?template=bounty.yml). Anyone can propose one, and a core contributor reviews it before it reaches the 
+
+---
+
+## 简体中文 (zh-CN)
+
+# 如何认领赏金
+
+## 开始之前
+
+- 仔细阅读赏金内容。每张卡片都会链接到一个 GitHub issue，其中写明了完整的范围、交付物与验收标准
+- 确认状态：只有 **OPEN** 的赏金可以认领
+- 也要查看 issue 的 **assignee（负责人）**。看板是批量更新的，因此显示 OPEN 的赏金可能已经分配给了别人，issue 始终是权威来源
+- 如果设置了截止日期，请确认你能在截止前完成
+- 认领和提交都需要一个 GitHub 账号
+
+## 认领流程
+
+1. **找到赏金**——浏览[进行中的赏金](/bounty)看板，找到与你的技能匹配的 OPEN 赏金。可以按类别、学科、状态或报酬筛选。**Apply** 和 **GitHub** 两个按钮会把你带到同一个地方：包含完整要求的 GitHub issue。
+2. **留言认领**——在 GitHub issue 下留言，说明你想做这项工作的意向，并简要写清你的做法、预计时间线和相关经验。核心贡献者会确认你的认领并**把 issue 分配给你**，这才会把状态标记为 CLAIMED。同一时间只有一位贡献者持有认领。看板卡片可能需要一点时间更新，请以分配结果为准。
+3. **完成工作**——按 issue 中的验收标准完成工作。审查者正是对照这些标准进行检查，因此请把它们当作完成的定义，而不是建议。如有疑问，请在 issue 讨论区或 Arrow Discord 中提问。及时向团队同步进展，如果进度落后要尽早说明。长时间没有进展的赏金可能会重新开放给其他人。
+4. **签署 CLA**——在你的第一次贡献被合并之前，需要签署[贡献者许可协议](/docs/guides/sign-cla)。只需一分钟，且只需签一次。建议现在就签而不是等到最后，因为未签署者的 pull request 会自动无法通过 `cla-signed` 检查。
+5. **提交审查**——按照 issue 的要求提交 pull request 或交付物。请链接回对应的赏金 issue，方便审查者了解上下文。审查者会对照验收标准逐项检查。如果有无法满足的地方，请在 pull request 中说明理由，而不是悄悄略过。
+6. **获得报酬**——提交通过审查和验收后，将以 USDC 和 $ARROW 支付报酬。请在 Discord 中与核心贡献者确认收款细节。**不要在公开的 GitHub issue 中发布钱包地址。** 报酬通常在验收通过后的 5 个工作日内处理。
+
+## 提示
+
+- 从较小的赏金开始，在社区中积累记录
+- 如果某项赏金已被他人认领，也可以继续关注该 issue，因为认领有时会失效
+- 标记为 CLOSED 的赏金不再可用；历史赏金见[往期赏金](./previous-bounties)
+- 你不是开发者？许多赏金是 Content、Growth 或 Local 类工作而非代码工作，可以按学科筛选找到它们
+- 如果你有赏金想法，可以在 Discord 提出，或通过[赏金表单](https://github.com/Arrow-air/website/issues/new?template=bounty.yml)创建。任何人都可以提议，核心贡献者会审核后再让它进入看板
